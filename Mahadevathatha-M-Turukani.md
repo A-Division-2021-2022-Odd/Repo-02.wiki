@@ -1,5 +1,4 @@
 # Kinetic Animals
-### Mahadevathatha M Turukani
 
 ## Walking Dinosaur
 
