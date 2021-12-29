@@ -1,5 +1,5 @@
 # Kinetic Animals
-## Group 15
+## Group 2
 ### Piyush Deshpande
 
 |Sl no.|Model name|Components|Working principle|Links|
