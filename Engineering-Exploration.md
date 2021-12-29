@@ -1,5 +1,5 @@
 # Kinetic Animals
-## Team 02
+## Climbing Monkey
 ### Mahadevathatha M Turukani
 
 |Sl.no|Components|Working principle|Links|
