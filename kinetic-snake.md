@@ -1,4 +1,6 @@
 # Kinetic snake
+## group 2
+### Mahantesh.V.Choushetti
 |slno|components required|working principle|links|
 |----|-------------------|-----------------|-----|
 |1|cardboard box|   |https://youtu.be/9Wf8_pOIDfQ
