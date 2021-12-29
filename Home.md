@@ -3,4 +3,5 @@
 
 |Sl.no|Components|Working principle|Links|
 |-----|----------|-----------------|-----|
-|-----|Electronics Mechanical|-----|------|
+|01|wood plaque, grindstone, rounded bearings, 
+    
