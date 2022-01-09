@@ -1,9 +1,9 @@
-# ESTABLISHING FUNCTIONS
-|Sl no.|User's perspective|Designer's perspective|
+## 1.1 ESTABLISHING FUNCTIONS
+|Sl no.| User's perspective |Designer's perspective|
 |------|------------------|----------------------|
-|01|Aesthetically pleasing|LED blinking lights|
+|01|Aesthetically pleasing |LED blinking lights|
 |02|Movable|Wag its tail|
-|03|Interact with customers|Wag its ears|
+|03|Interact with customers |Wag its ears|
 |04||Play music|
 |05||Battery indicator|
 |06||Power indication|
@@ -11,7 +11,7 @@
 |08||Wireless control|
 |09||Skeleton casing|
 
-# FUNCTION TREE
+## 1.2 FUNCTION TREE
                            KINETIC DOG
     ____________________________|____________________________ 
    |                    |               |                    |
@@ -23,4 +23,7 @@
    |               approached        
   tail                  |
                   Remote access
+
+
+## 1.3 3.2 MORPHOLOGICAL CHART
                    
