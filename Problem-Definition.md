@@ -44,7 +44,7 @@
 |04|Users 3-4 Members|
 |05|Battery time 3 hours|
 
-### 1.4 Identifying Client's Functions.
+# 1.4 Identifying Client's Functions.
  _Step 1: Prepare a list of design functions._
 |Table 4: Functions identified.|
 |------------------------------|
