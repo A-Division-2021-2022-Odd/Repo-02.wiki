@@ -14,3 +14,48 @@
 |11|How much time will it be used per day?|3 hours|Constraint|
 |12|Should it have a stand to stay in when not being in use?|Yes|Objective|
 |13|Should it be illuminated and interactive?|Yes, it can be both|Function|
+
+
+
+
+# 1.2 Identifying Client's Objectives.
+  _Step 1:Prepare a list of design objectives._
+
+ |Table 2: Objectives identified.|
+ |-------------------------------|
+
+|sl.no.|Objectives|
+|------|----------|
+|01|Walk on Land|
+|02|Asthetic in appearance|
+|03|Light Weighted|
+|04|Children is primary user|
+
+# 1.3 Identifying Client's Constraints.
+  _Step 1: Prepare a list of design constraints._
+ |Table 3: Constraints identified.|
+ |--------------------------------|
+
+|Sl.No.| Constraints identified|
+|------|-----------------------|
+|01|Size 1feet*1feet*1feet|
+|02|Budget Rs 5000|
+|03|Time 75 days|
+|04|Users 3-4 Members|
+|05|Battery time 3 hours|
+
+### 1.4 Identifying Client's Functions.
+ _Step 1: Prepare a list of design functions._
+|Table 4: Functions identified.|
+|------------------------------|
+
+|Sl.No.| Functions identified|
+|------|---------------------|
+|01|Moving|
+|02|Remote Controlled|
+|03|Wag its tails|
+|04|Wag its ears|
+|05|Luminated|
+|06|Interactive|
+
+
