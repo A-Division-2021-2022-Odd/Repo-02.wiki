@@ -12,18 +12,8 @@
 |09||Skeleton casing|
 |10||Power transmission|
 ## 1.2 FUNCTION TREE
-                           KINETIC DOG
-    ____________________________|____________________________ 
-   |                    |               |                    |
-  Moving dog      Interactive       Indicator             Casing
-   |                    |               
-  legs            play music    
-   |                    |
-  ears            stands up when 
-   |               approached        
-  tail                  |
-                  Remote access
-
+                         
+![Function Tree](https://github.com/A-Division-2021-2022-Odd/Repo-02/blob/main/kinetic%20dog.jpeg)
 
 ## 1.3 MORPHOLOGICAL CHART
 |Sl.No| Subfunctions | Means 1|	Means 2|Means 3	|Means 4|   
