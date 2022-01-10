@@ -10,7 +10,7 @@
 |07||Approach detection|
 |08||Wireless control|
 |09||Skeleton casing|
-
+|10||Power transmission|
 ## 1.2 FUNCTION TREE
                            KINETIC DOG
     ____________________________|____________________________ 
